@@ -10,7 +10,7 @@ Seu objetivo é apresentar os principais serviços, gerar confiança através do
 
 ## 📱 Preview
 
-
+![Preview do projeto](assets/images/mini-site-glm.png)
 
 ## ✨ Funcionalidades
 
@@ -33,9 +33,11 @@ Seu objetivo é apresentar os principais serviços, gerar confiança através do
 
 O projeto foi desenvolvido seguindo a abordagem **Mobile First**, priorizando uma navegação rápida e intuitiva para usuários que acessam o link através do Instagram.
 
-## 🔗 Acesse o projeto
+## 🔗 Projeto Online
 
-**Site:** 
+**Acesse o projeto:**
+
+https://mini-site-graziele-luiz.vercel.app/
 
 ## 👩🏻‍💻 Desenvolvido por
 
