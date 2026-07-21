@@ -37,7 +37,7 @@ O projeto foi desenvolvido seguindo a abordagem **Mobile First**, priorizando um
 
 **Acesse o projeto:**
 
-https://mini-site-graziele-luiz.vercel.app/
+https://grazieleluizmakeup.vercel.app/
 
 ## 👩🏻‍💻 Desenvolvido por
 
